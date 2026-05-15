@@ -1,0 +1,76 @@
+**************************************************
+Report         : designs
+
+Reference      : r:/WORK/alu
+Implementation : i:/WORK/alu
+Version        : V-2023.12-SP4
+Date           : Sun Feb 22 15:27:02 2026
+**************************************************
+
+ ______________________________________________________________________________ 
+|                                                                              |
+|  Legend:                                                                     |
+|           Statistics                  Attributes                             |
+|             c = number of cells         c = CONSENSUS resolution type        |
+|                 linked(unlinked)        x = BLACKBOX resolution type         |
+|             p = number of ports         a = AND resolution type              |
+|             n = number of nets          o = OR resolution type               |
+|                                         f = flatten                          |
+|                                         r = retimed                          |
+|                                         v = VHDL configuration               |
+|______________________________________________________________________________|
+
+
+########################################################################################################
+####    DESIGN LIBRARY - i:/WORK
+########################################################################################################
+Design Name                              Statistics                   Attributes     Verification status
+-----------                              ----------                   ----------     -------------------
+alu                                      c21(0) p36 n91                  c                    Passing
+arith_block                              c48(0) p32 n98                  c                     
+comparator_block                         c57(0) p19 n73                  c                     
+fa_0                                     c3(0) p5 n7                     c                     
+fa_1                                     c3(0) p5 n7                     c                     
+fa_2                                     c3(0) p5 n7                     c                     
+fa_3                                     c3(0) p5 n7                     c                     
+fa_4                                     c3(0) p5 n7                     c                     
+fa_5                                     c3(0) p5 n7                     c                     
+fa_6                                     c3(0) p5 n7                     c                     
+ha                                       c5(0) p4 n7                     c                     
+logic_block                              c66(0) p26 n84                  c                     
+mux_0                                    c14(0) p25 n31                  c                     
+mux_1                                    c14(0) p25 n31                  c                     
+mux_2                                    c12(0) p25 n29                  c                     
+mux_3                                    c12(0) p25 n29                  c                     
+reg_block                                c17(0) p18 n27                  c                     
+shifter_block                            c23(0) p20 n35                  c                     
+
+
+########################################################################################################
+####    DESIGN LIBRARY - r:/WORK
+########################################################################################################
+Design Name                              Statistics                   Attributes     Verification status
+-----------                              ----------                   ----------     -------------------
+M_RTL_ADD_UNS_2                          c12(0) p8 n17                   c                     
+M_RTL_ADD_UNS_8                          c42(0) p26 n59                  c                     
+M_RTL_EQ_8                               c11(0) p17 n27                  c                     
+M_RTL_EQ_CONST_2_0                       c5(0) p3 n7                     c                     
+M_RTL_EQ_CONST_2_1                       c4(0) p3 n6                     c                     
+M_RTL_EQ_CONST_2_2                       c4(0) p3 n6                     c                     
+M_RTL_EQ_CONST_2_3                       c5(0) p3 n7                     c                     
+M_RTL_GT_UNS_8                           c35(0) p17 n51                  c                     
+M_RTL_LT_UNS_8                           c35(0) p17 n51                  c                     
+M_RTL_WMUX_2_1                           c7(0) p7 n13                    c                     
+M_RTL_WMUX_2_8                           c42(0) p28 n62                  c                     
+M_RTL_WMUX_4_8                           c91(0) p48 n131                 c                     
+alu                                      c8(0) p36 n78                   c                     
+arith_block                              c26(0) p32 n75                  c                     
+comparator_block                         c14(0) p19 n30                  c                     
+fa                                       c5(0) p5 n10                    c                     
+ha                                       c4(0) p4 n6                     c                     
+logic_block                              c40(0) p26 n65                  c                     
+mux                                      c5(0) p25 n29                   c                     
+reg_block                                c22(0) p18 n32                  c                     
+shifter_block                            c29(0) p20 n47                  c                     
+
+1

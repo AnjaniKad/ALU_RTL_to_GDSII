@@ -1,0 +1,32 @@
+ 
+****************************************
+Report : area
+Design : alu
+Version: V-2023.12-SP4
+Date   : Sun Mar  8 15:54:47 2026
+****************************************
+
+Library(s) Used:
+
+    saed32hvt_ff0p95v125c (File: /home/userdata/23bec0276/vac_26/ref/DBs/saed32hvt_ff0p95v125c.db)
+    saed32rvt_ff0p95v125c (File: /home/userdata/23bec0276/vac_26/ref/DBs/saed32rvt_ff0p95v125c.db)
+    saed32lvt_ff0p95v125c (File: /home/userdata/23bec0276/vac_26/ref/DBs/saed32lvt_ff0p95v125c.db)
+
+Number of ports:                          290
+Number of nets:                           524
+Number of cells:                          266
+Number of combinational cells:            233
+Number of sequential cells:                16
+Number of macros/black boxes:               0
+Number of buf/inv:                         68
+Number of references:                       7
+
+Combinational area:                495.580805
+Buf/Inv area:                       98.607874
+Noncombinational area:             113.856514
+Macro/Black Box area:                0.000000
+Net Interconnect area:             110.246529
+
+Total cell area:                   609.437319
+Total area:                        719.683848
+1

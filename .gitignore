@@ -1,0 +1,32 @@
+# Log files
+*.log
+*.lck
+
+# Compiled simulation
+simv
+simv.daidir/
+csrc/
+*.key
+
+# EDA working directories
+FM_WORK/
+FM_INFO/
+FM_INFO1/
+alib-52/
+db/
+starrc/
+signoff_fill_run/
+post_import_design/
+
+# Auto-generated
+*.svf
+*.fsdb
+novas_dump.log
+command.log
+
+# Large binary libs
+lib_vac_26/
+
+# OS files
+.DS_Store
+Thumbs.db

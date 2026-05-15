@@ -1,0 +1,203 @@
+**************************************************
+Report         : matched_points
+
+Reference      : r:/WORK/alu
+Implementation : i:/WORK/alu
+Version        : V-2023.12-SP4
+Date           : Sun Feb 22 15:27:09 2026
+**************************************************
+
+52 Matched points:
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[0]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_0_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[1]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_1_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[2]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_2_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[3]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_3_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[4]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_4_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[5]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_5_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[6]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_6_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/rb/out_reg[7]
+  Impl DFF        Name(Last) i:/WORK/alu/rb/out_reg_7_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[0]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_0_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[1]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_1_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[2]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_2_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[3]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_3_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[4]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_4_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[5]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_5_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[6]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_6_
+
+  Ref  DFF        Name(Last) r:/WORK/alu/sb/sh_reg[7]
+  Impl DFF        Name(Last) i:/WORK/alu/sb/sh_reg_7_
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[0]
+  Impl Port       Name(Last) i:/WORK/alu/a[0]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[1]
+  Impl Port       Name(Last) i:/WORK/alu/a[1]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[2]
+  Impl Port       Name(Last) i:/WORK/alu/a[2]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[3]
+  Impl Port       Name(Last) i:/WORK/alu/a[3]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[4]
+  Impl Port       Name(Last) i:/WORK/alu/a[4]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[5]
+  Impl Port       Name(Last) i:/WORK/alu/a[5]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[6]
+  Impl Port       Name(Last) i:/WORK/alu/a[6]
+
+  Ref  Port       Name(Last) r:/WORK/alu/a[7]
+  Impl Port       Name(Last) i:/WORK/alu/a[7]
+
+  Ref  Port       Name(Last) r:/WORK/alu/aeqb
+  Impl Port       Name(Last) i:/WORK/alu/aeqb
+
+  Ref  Port       Name(Last) r:/WORK/alu/agtb
+  Impl Port       Name(Last) i:/WORK/alu/agtb
+
+  Ref  Port       Name(Last) r:/WORK/alu/altb
+  Impl Port       Name(Last) i:/WORK/alu/altb
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[0]
+  Impl Port       Name(Last) i:/WORK/alu/b[0]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[1]
+  Impl Port       Name(Last) i:/WORK/alu/b[1]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[2]
+  Impl Port       Name(Last) i:/WORK/alu/b[2]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[3]
+  Impl Port       Name(Last) i:/WORK/alu/b[3]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[4]
+  Impl Port       Name(Last) i:/WORK/alu/b[4]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[5]
+  Impl Port       Name(Last) i:/WORK/alu/b[5]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[6]
+  Impl Port       Name(Last) i:/WORK/alu/b[6]
+
+  Ref  Port       Name(Last) r:/WORK/alu/b[7]
+  Impl Port       Name(Last) i:/WORK/alu/b[7]
+
+  Ref  Port       Name(Last) r:/WORK/alu/c
+  Impl Port       Name(Last) i:/WORK/alu/c
+
+  Ref  Port       Name(Last) r:/WORK/alu/clk
+  Impl Port       Name(Last) i:/WORK/alu/clk
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[0]
+  Impl Port       Name(Last) i:/WORK/alu/f[0]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[1]
+  Impl Port       Name(Last) i:/WORK/alu/f[1]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[2]
+  Impl Port       Name(Last) i:/WORK/alu/f[2]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[3]
+  Impl Port       Name(Last) i:/WORK/alu/f[3]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[4]
+  Impl Port       Name(Last) i:/WORK/alu/f[4]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[5]
+  Impl Port       Name(Last) i:/WORK/alu/f[5]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[6]
+  Impl Port       Name(Last) i:/WORK/alu/f[6]
+
+  Ref  Port       Name(Last) r:/WORK/alu/f[7]
+  Impl Port       Name(Last) i:/WORK/alu/f[7]
+
+  Ref  Port       Name(Last) r:/WORK/alu/rst
+  Impl Port       Name(Last) i:/WORK/alu/rst
+
+  Ref  Port       Name(Last) r:/WORK/alu/s[0]
+  Impl Port       Name(Last) i:/WORK/alu/s[0]
+
+  Ref  Port       Name(Last) r:/WORK/alu/s[1]
+  Impl Port       Name(Last) i:/WORK/alu/s[1]
+
+  Ref  Port       Name(Last) r:/WORK/alu/s[2]
+  Impl Port       Name(Last) i:/WORK/alu/s[2]
+
+  Ref  Port       Name(Last) r:/WORK/alu/s[3]
+  Impl Port       Name(Last) i:/WORK/alu/s[3]
+
+  Ref  Port       Name(Last) r:/WORK/alu/v
+  Impl Port       Name(Last) i:/WORK/alu/v
+
+  Ref  Port       Name(Last) r:/WORK/alu/z
+  Impl Port       Name(Last) i:/WORK/alu/z
+
+ [BBNet: multiply-driven net
+  BBox:  black-box
+  BBPin: black-box pin
+  Block: hierarchical block
+  BlPin: hierarchical block pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Net:   matchable net
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point
+
+  Func:  matched by function
+  Name:  matched by name
+  Topo:  matched by topology
+  User:  matched by user
+
+  Last:  matched during most recent matching]
+
+1

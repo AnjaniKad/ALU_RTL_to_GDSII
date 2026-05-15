@@ -1,0 +1,2255 @@
+ 
+                              IC Compiler II (TM)
+
+                Version V-2023.12-SP4 for linux64 - Jun 03, 2024
+                           Base build date 2024/05/13
+
+                    Copyright (c) 1988 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+icc2_shell> open_lib lib_vac_26/
+Information: Loading library file '/home/userdata/23bec0276/vac_26/lib_vac_26/' (FILE-007)
+Information: Loading library file '/home/userdata/23bec0276/vac_26/ref/CLIBs/saed32_hvt.ndm' (FILE-007)
+Information: Loading library file '/home/userdata/23bec0276/vac_26/ref/CLIBs/saed32_lvt.ndm' (FILE-007)
+Information: Loading library file '/home/userdata/23bec0276/vac_26/ref/CLIBs/saed32_rvt.ndm' (FILE-007)
+{lib_vac_26}
+icc2_shell> list_blocks
+Lib lib_vac_26 /home/userdata/23bec0276/vac_26/lib_vac_26 tech current
+  ->  0 alu.design Feb-22-12:20
+  ->  0 import_done.design Feb-22-12:20
+  ->  0 floorplan_done.design Mar-29-11:48
+  ->  0 powerplan_done.design Mar-29-12:19
+  ->  0 placement_done.design Mar-29-14:54
+  ->  0 cts_done.design Mar-29-15:24
+  ->  0 initial_route.design Mar-29-15:36
+  ->  0 route_done.design Mar-29-15:41
+8
+icc2_shell> open_block route_done
+NP[]: App option "time.enable_xcaps_stitch" changed to "true"
+Information: User units loaded from library 'saed32_hvt|saed32_hvt_std' (LNK-040)
+Opening block 'lib_vac_26:route_done.design' in edit mode
+{lib_vac_26:route_done.design}
+icc2_shell> start_gui
+icc2_shell> link_block
+Using libraries: lib_vac_26 saed32_hvt saed32_lvt saed32_rvt
+Visiting block lib_vac_26:route_done.design
+Design 'alu' was successfully linked.
+1
+icc2_shell> current_lib
+{lib_vac_26}
+icc2_shell> current_block
+{lib_vac_26:route_done.design}
+icc2_shell> write_verilog alu_routed_netlist.v
+1
+icc2_shell> write_sdc -output alu_routed_netlist.sdc
+Information: The command 'write_sdc' cleared the undo history. (UNDO-016)
+
+Warning: Multiply cell derates are skipped!
+
+Warning: Multiply net derates are skipped!
+1
+icc2_shell> report_qor -summary
+[icc2-lic Sat Apr  4 10:30:14 2026] Command 'report_qor' requires licenses
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending authorization request for 'ICCompilerII'
+[icc2-lic Sat Apr  4 10:30:14 2026] Authorization request for 'ICCompilerII' failed (-5)
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending authorization request for 'ICCompilerII-4'
+[icc2-lic Sat Apr  4 10:30:14 2026] Authorization request for 'ICCompilerII-4' failed (-5)
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending authorization request for 'ICCompilerII-8'
+[icc2-lic Sat Apr  4 10:30:14 2026] Authorization request for 'ICCompilerII-8' succeeded
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending authorization request for 'ICCompilerII-NX'
+[icc2-lic Sat Apr  4 10:30:14 2026] Authorization request for 'ICCompilerII-NX' succeeded
+[icc2-lic Sat Apr  4 10:30:14 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:30:14 2026] Count request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:30:14 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:30:15 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:30:15 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:30:15 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:30:15 2026] Count request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:30:15 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:30:15 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:30:15 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:30:15 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:30:15 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: Timer using 1 threads
+****************************************
+Report : qor
+        -summary
+Design : alu
+Version: V-2023.12-SP4
+Date   : Sat Apr  4 10:30:15 2026
+****************************************
+Warning: Corner fast:  0 process number, 3 process label, 0 voltage, and 0 temperature mismatches. (PVT-030)
+Warning: 260 cells affected for early, 260 for late. (PVT-031)
+Warning: 21 port driving_cells affected for early, 21 for late. (PVT-034)
+Warning: Corner slow:  0 process number, 3 process label, 0 voltage, and 0 temperature mismatches. (PVT-030)
+Warning: 260 cells affected for early, 260 for late. (PVT-031)
+Warning: 21 port driving_cells affected for early, 21 for late. (PVT-034)
+Information: The stitching and editing of coupling caps is turned ON for design 'lib_vac_26:route_done.design'. (TIM-125)
+Information: Design route_done has 291 nets, 0 global routed, 289 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'alu'. (NEX-022)
+---extraction options---
+Corner: slow
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+Corner: fast
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+Global options:
+ late_ccap_threshold       : 3 fF
+ late_ccap_ratio           : 0.03
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 1
+ extract.connect_open           : true
+ extract.enable_coupling_cap    : true
+Extracting design: route_done 
+Information: coupling capacitance is created explicitly. (NEX-029)
+Information: 289 nets are successfully extracted. (NEX-028)
+Information: PrimeTime context in timer is initialized.
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 289, routed nets = 289, across physical hierarchy nets = 0, parasitics cached nets = 289, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+Information: Update timing is using PrimeTime delay calculation. (TIM-201)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   primetime
+Signal Integrity Analysis:                 enabled
+Timing Window Analysis:                    enabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   enabled
+LLE:                                       disabled
+ML Acceleration:                           off
+Smart Arc Optimization:                    disabled
+************************************************************
+Information: Timer using 'PrimeTime Delay Calculation, SI, Timing Window Analysis'. (TIM-050)
+
+Timing
+---------------------------------------------------------------------------
+Context                                 WNS            TNS            NVE
+---------------------------------------------------------------------------
+func_slow          (Setup)            -0.02          -0.03              2
+Design             (Setup)            -0.02          -0.03              2
+
+func_fast          (Hold)              0.04           0.00              0
+Design             (Hold)              0.04           0.00              0
+---------------------------------------------------------------------------
+
+Miscellaneous
+---------------------------------------------------------------------------
+Cell Area (netlist):                            664.33
+Cell Area (netlist and physical only):          861.04
+Nets with DRC Violations:        1
+1
+icc2_shell> source ./timing_eco.tcl
+Current instance is the top-level of block 'lib_vac_26:route_done.design'
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 31.0960).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 32.9200).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 1.6080).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 34.4400).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 5.8640).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 4.3440).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 29.5760).
+[icc2-lic Sat Apr  4 10:48:30 2026] Command 'add_buffer' requires licenses
+[icc2-lic Sat Apr  4 10:48:30 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:48:30 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:48:30 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:48:30 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell is added at (0.1430 36.2640).
+Current instance is the top-level of block 'lib_vac_26:route_done.design'
+Warning: Nothing implicitly matched 'U1' (SEL-003)
+Error: Nothing matched for cells (SEL-005)
+Error: 0 cell(s) are sized.
+        Use error_info for more info. (CMD-013)
+Information: script '/home/userdata/23bec0276/vac_26/timing_eco.tcl'
+                stopped at line 21 due to error. (CMD-081)
+Extended error info:
+0 cell(s) are sized.
+    while executing
+"size_cell {U1} {IBUFFX2_HVT}"
+    (file "/home/userdata/23bec0276/vac_26/timing_eco.tcl" line 21)
+ -- End Extended Error Info
+icc2_shell> connect_pg_net -net VDD [get_pins -hier * -filter "name==VDD"]
+1
+icc2_shell> connect_pg_net -net VSS [get_pins -hier * -filter "name==VSS"]
+1
+icc2_shell> place_eco_cells -eco_changed_cells
+[icc2-lic Sat Apr  4 10:49:43 2026] Command 'place_eco_cells' requires licenses
+[icc2-lic Sat Apr  4 10:49:43 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:49:43 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:49:43 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:49:43 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:49:43 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:49:43 2026] Check-out of alternate set of keys directly with queueing was successful
+Classical legalizer is enabled.
+Cannot find physical block
+Error: 0
+        Use error_info for more info. (CMD-013)
+icc2_shell> report_utilization
+****************************************
+Report : report_utilization
+Design : alu
+Version: V-2023.12-SP4
+Date   : Sat Apr  4 10:51:24 2026
+****************************************
+Utilization Ratio:                      0.4444
+Utilization options:
+ - Area calculation based on:           site_row of block route_done
+ - Categories of objects excluded:      hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:                             1531.4717
+Total Capacity Area:                    1531.4717
+Total Area of cells:                    680.5976
+Area of excluded objects:
+ - hard_macros         :                0.0000
+ - macro_keepouts      :                0.0000
+ - soft_macros         :                0.0000
+ - io_cells            :                0.0000
+ - hard_blockages      :                0.0000
+Total Area of excluded objects:         0.0000
+Ratio of excluded objects:              0.0000
+
+Utilization of site-rows with:
+ - Site 'unit':                         0.4444
+
+0.4444
+icc2_shell> check_legality
+[icc2-lic Sat Apr  4 10:51:43 2026] Command 'check_legality' requires licenses
+[icc2-lic Sat Apr  4 10:51:43 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:51:43 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:51:43 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:51:43 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:51:43 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:51:43 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: The command 'check_legality' cleared the undo history. (UNDO-016)
+
+************************
+
+running check_legality
+
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+        place.legalize.enable_prerouted_net_check: 1
+        place.legalize.num_tracks_for_access_check: 1
+        place.legalize.use_eol_spacing_for_access_check: 0
+        place.legalize.allow_touch_track_for_access_check: 1
+        place.legalize.reduce_conservatism_in_eol_check: 0
+        place.legalize.preroute_shape_merge_distance: 0.0
+        place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 230 total shapes.
+Layer M2: cached 156 shapes out of 1485 total shapes.
+Cached 312 vias out of 3070 total vias.
+
+check_legality for block design alu ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.7144 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 68 ref cells (19 fillers) from library
+Design has no advanced rules
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+        16          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         8          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         8          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+        32          0          0  TOTAL
+
+TOTAL 32 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+        16          0          0    Two objects overlap.
+          16          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         8          0          0    A cell is not aligned with a site.
+           8          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         8          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           8          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+
+check_legality for block design alu failed!
+
+check_legality failed.
+
+**************************
+
+0
+icc2_shell> legalize_placement
+[icc2-lic Sat Apr  4 10:54:26 2026] Command 'legalize_placement' requires licenses
+[icc2-lic Sat Apr  4 10:54:26 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:54:26 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:54:26 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:54:26 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:26 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:54:26 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: Starting 'legalize_placement' (FLW-8000)
+Information: Time: 2026-04-04 10:54:26 / Session:  00:58:47 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 675 MB (FLW-8100)
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+        place.legalize.enable_prerouted_net_check: 1
+        place.legalize.num_tracks_for_access_check: 1
+        place.legalize.use_eol_spacing_for_access_check: 0
+        place.legalize.allow_touch_track_for_access_check: 1
+        place.legalize.reduce_conservatism_in_eol_check: 0
+        place.legalize.preroute_shape_merge_distance: 0.0
+        place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 230 total shapes.
+Layer M2: cached 156 shapes out of 1485 total shapes.
+Cached 312 vias out of 3070 total vias.
+
+Legalizing Top Level Design alu ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 1.4278 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 68 ref cells (19 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     1531.47          526        Yes DEFAULT_VA
+
+Warning: max_legality_failures=5000 ignored.
+        To use it, set limit_legality_checks to true.
+Warning: max_legality_check_range=500 ignored.
+        To use it, set limit_legality_checks to true.
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (0 sec)
+Legalization complete (0 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                    526
+number of references:                68
+number of site rows:                 23
+number of locations attempted:     4075
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:         265 (2643 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.238 um ( 0.14 row height)
+rms weighted cell displacement:   0.238 um ( 0.14 row height)
+max cell displacement:            1.690 um ( 1.01 row height)
+avg cell displacement:            0.048 um ( 0.03 row height)
+avg weighted cell displacement:   0.048 um ( 0.03 row height)
+number of cells moved:               16
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: U_PTECO_DRC_BUF3 (NBUFFX2_LVT)
+  Input location: (0.143,1.608)
+  Legal location: (1.456,2.672)
+  Displacement:   1.690 um ( 1.01 row height)
+Cell: U_PTECO_DRC_BUF8_0 (NBUFFX2_LVT)
+  Input location: (0.143,36.264)
+  Legal location: (1.456,36.112)
+  Displacement:   1.322 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF7_0 (NBUFFX2_LVT)
+  Input location: (0.143,29.576)
+  Legal location: (1.456,29.424)
+  Displacement:   1.322 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF2_0 (NBUFFX2_LVT)
+  Input location: (0.143,32.92)
+  Legal location: (1.456,32.768)
+  Displacement:   1.322 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF5 (NBUFFX2_LVT)
+  Input location: (0.143,5.864)
+  Legal location: (1.456,6.016)
+  Displacement:   1.322 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF6 (NBUFFX2_LVT)
+  Input location: (0.143,4.344)
+  Legal location: (1.456,4.344)
+  Displacement:   1.313 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF4_0 (NBUFFX2_LVT)
+  Input location: (0.143,34.44)
+  Legal location: (1.456,34.44)
+  Displacement:   1.313 um ( 0.79 row height)
+Cell: U_PTECO_DRC_BUF1_0 (NBUFFX2_LVT)
+  Input location: (0.143,31.096)
+  Legal location: (1.456,31.096)
+  Displacement:   1.313 um ( 0.79 row height)
+Cell: mc2/HFSBUF_649_166 (NBUFFX2_RVT)
+  Input location: (1.608,4.344)
+  Legal location: (2.672,4.344)
+  Displacement:   1.064 um ( 0.64 row height)
+Cell: mc2/HFSINV_678_165 (INVX2_RVT)
+  Input location: (1.76,6.016)
+  Legal location: (2.672,6.016)
+  Displacement:   0.912 um ( 0.55 row height)
+
+Legalization succeeded.
+Total Legalizer CPU: 2.846
+Total Legalizer Wall Time: 3.496
+----------------------------------------------------------------
+Information: Ending   'legalize_placement' (FLW-8001)
+Information: Time: 2026-04-04 10:54:29 / Session:  00:58:51 / Command:  00:00:03 / CPU:  00:00:02 / Memory: 675 MB (FLW-8100)
+1
+icc2_shell> check_legality
+[icc2-lic Sat Apr  4 10:54:34 2026] Command 'check_legality' requires licenses
+[icc2-lic Sat Apr  4 10:54:34 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:54:34 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:54:34 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:54:34 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:54:34 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:54:34 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: The command 'check_legality' cleared the undo history. (UNDO-016)
+
+************************
+
+running check_legality
+
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+        place.legalize.enable_prerouted_net_check: 1
+        place.legalize.num_tracks_for_access_check: 1
+        place.legalize.use_eol_spacing_for_access_check: 0
+        place.legalize.allow_touch_track_for_access_check: 1
+        place.legalize.reduce_conservatism_in_eol_check: 0
+        place.legalize.preroute_shape_merge_distance: 0.0
+        place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 230 total shapes.
+Layer M2: cached 156 shapes out of 1485 total shapes.
+Cached 312 vias out of 3070 total vias.
+
+check_legality for block design alu ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.9033 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 68 ref cells (19 fillers) from library
+Design has no advanced rules
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         0          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         0          0          0  TOTAL
+
+TOTAL 0 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         0          0          0    Two objects overlap.
+           0          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+
+check_legality for block design alu succeeded!
+
+
+check_legality succeeded.
+
+**************************
+
+1
+icc2_shell> route_eco
+[icc2-lic Sat Apr  4 10:55:01 2026] Command 'route_eco' requires licenses
+[icc2-lic Sat Apr  4 10:55:01 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:55:01 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:55:01 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:55:01 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:01 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:55:01 2026] Check-out of alternate set of keys directly with queueing was successful
+Generating Timing information  
+Information: The RC mode used is DR for design 'alu'. (NEX-022)
+Extracting design: route_done 
+Information: coupling capacitance is created explicitly. (NEX-029)
+Information: 289 nets are successfully extracted. (NEX-028)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Design Average RC for design route_done  (NEX-011)
+Information: r = 1.152344 ohm/um, via_r = 0.500000 ohm/cut, c = 0.078094 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.590020 ohm/um, via_r = 0.500000 ohm/cut, c = 0.088591 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Design  Scenario func_slow (Mode func Corner slow)
+Generating Timing information  ... Done
+[End of Generating Timing Information] Elapsed real time: 0:00:00 
+[End of Generating Timing Information] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Cell Min-Routing-Layer = M2
+Cell Max-Routing-Layer = M7
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Warning: Net HFSNET_21 has a frontside min_layer M1 that is outside the global min/max layer range M2 - M7. (ZRT-798)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+[ECO: DbIn With Extraction] Elapsed real time: 0:00:00 
+[ECO: DbIn With Extraction] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: DbIn With Extraction] Stage (MB): Used   19  Alloctr   20  Proc    0 
+[ECO: DbIn With Extraction] Total (MB): Used   22  Alloctr   23  Proc 8359 
+[ECO: Before Refresh Via Ladder Phase] Elapsed real time: 0:00:00 
+[ECO: Before Refresh Via Ladder Phase] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: Before Refresh Via Ladder Phase] Stage (MB): Used   19  Alloctr   20  Proc    0 
+[ECO: Before Refresh Via Ladder Phase] Total (MB): Used   22  Alloctr   23  Proc 8359 
+
+    Found 0 via ladders to verify.
+
+VIA LADDER INFO: found 0 via ladder DRCs across 0 nets.
+Updating the database ...
+
+    Via ladders will be inserted on 0 of 0 ports with via ladder constraints.
+
+Updating the database ...
+[Arrange data for GR] Elapsed real time: 0:00:00 
+[Arrange data for GR] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Arrange data for GR] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Arrange data for GR] Total (MB): Used   22  Alloctr   23  Proc 8359 
+[ECO: After Refresh Via Ladder Phase] Elapsed real time: 0:00:00 
+[ECO: After Refresh Via Ladder Phase] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: After Refresh Via Ladder Phase] Stage (MB): Used   19  Alloctr   20  Proc    0 
+[ECO: After Refresh Via Ladder Phase] Total (MB): Used   22  Alloctr   23  Proc 8359 
+[ECO: Analysis] Elapsed real time: 0:00:00 
+[ECO: Analysis] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: Analysis] Stage (MB): Used   19  Alloctr   20  Proc    0 
+[ECO: Analysis] Total (MB): Used   22  Alloctr   23  Proc 8359 
+Num of eco nets = 299
+Num of open eco nets = 21
+[ECO: Init] Elapsed real time: 0:00:00 
+[ECO: Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: Init] Stage (MB): Used   19  Alloctr   20  Proc    0 
+[ECO: Init] Total (MB): Used   22  Alloctr   23  Proc 8359 
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used   27  Alloctr   27  Proc 8359 
+Info: route.global.delay_based_route_rejection is 16.
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.global.*'
+global.deterministic                                    :        on                  
+global.timing_driven                                    :        true                
+
+Begin global routing.
+Loading timing information to the router from design
+Timing information loaded to the router.
+[End of Loading Timing] Elapsed real time: 0:00:00 
+[End of Loading Timing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Constructing data structure ...
+Design statistics:
+Design Bounding Box (0.00um,0.00um,41.82um,40.46um)
+Number of routing layers = 10
+layer M1, dir Hor, min width = 0.05um, min space = 0.05um pitch = 0.152um
+layer M2, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.152um
+layer M3, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M4, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M5, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M6, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M7, dir Hor, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M8, dir Ver, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M9, dir Hor, min width = 0.16um, min space = 0.16um pitch = 2.432um
+layer MRDL, dir Ver, min width = 2um, min space = 2um pitch = 4.864um
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    1  Alloctr    1  Proc    0 
+[End of Build Tech Data] Total (MB): Used   32  Alloctr   32  Proc 8359 
+Net statistics:
+Total number of nets     = 299
+Number of nets to route  = 21
+Number of nets with min-layer-mode soft = 5
+Number of nets with min-layer-mode soft-cost-low = 1
+Number of nets with min-layer-mode soft-cost-medium = 4
+13 nets are partially connected,
+ of which 13 are detail routed and 0 are global routed.
+278 nets are fully connected,
+ of which 278 are detail routed and 0 are global routed.
+4 nets have non-default rule clk_rule1
+         4 non-user-specified nets, 4 non-user-specified clock nets, 0 user-specified nets
+Net length statistics: 
+Net Count(Ignore Fully Rted) 21, Total Half Perimeter Wire Length (HPWL) 309 microns
+HPWL   0 ~   50 microns: Net Count       18     Total HPWL          140 microns
+HPWL  50 ~  100 microns: Net Count        3     Total HPWL          169 microns
+HPWL 100 ~  200 microns: Net Count        0     Total HPWL            0 microns
+HPWL 200 ~  300 microns: Net Count        0     Total HPWL            0 microns
+HPWL 300 ~  400 microns: Net Count        0     Total HPWL            0 microns
+HPWL 400 ~  500 microns: Net Count        0     Total HPWL            0 microns
+HPWL 500 ~  600 microns: Net Count        0     Total HPWL            0 microns
+HPWL 600 ~  700 microns: Net Count        0     Total HPWL            0 microns
+HPWL 700 ~  800 microns: Net Count        0     Total HPWL            0 microns
+HPWL 800 ~  900 microns: Net Count        0     Total HPWL            0 microns
+HPWL 900 ~ 1000 microns: Net Count        0     Total HPWL            0 microns
+HPWL     > 1000 microns: Net Count        0     Total HPWL            0 microns
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build All Nets] Total (MB): Used   32  Alloctr   33  Proc 8359 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 25 gCells x 25 gCells
+Average gCell capacity  4.49     on layer (1)    M1
+Average gCell capacity  10.46    on layer (2)    M2
+Average gCell capacity  5.05     on layer (3)    M3
+Average gCell capacity  5.17     on layer (4)    M4
+Average gCell capacity  2.54     on layer (5)    M5
+Average gCell capacity  2.50     on layer (6)    M6
+Average gCell capacity  1.17     on layer (7)    M7
+Average gCell capacity  1.20     on layer (8)    M8
+Average gCell capacity  0.00     on layer (9)    M9
+Average gCell capacity  0.00     on layer (10)   MRDL
+Average number of tracks per gCell 10.68         on layer (1)    M1
+Average number of tracks per gCell 11.04         on layer (2)    M2
+Average number of tracks per gCell 5.40  on layer (3)    M3
+Average number of tracks per gCell 5.56  on layer (4)    M4
+Average number of tracks per gCell 2.72  on layer (5)    M5
+Average number of tracks per gCell 2.80  on layer (6)    M6
+Average number of tracks per gCell 1.40  on layer (7)    M7
+Average number of tracks per gCell 1.44  on layer (8)    M8
+Average number of tracks per gCell 0.76  on layer (9)    M9
+Average number of tracks per gCell 0.36  on layer (10)   MRDL
+Number of gCells = 6250
+Current Stage stats:
+[End of Build Congestion Map] Elapsed real time: 0:00:00 
+[End of Build Congestion Map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion Map] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Congestion Map] Total (MB): Used   32  Alloctr   33  Proc 8359 
+Current Stage stats:
+[End of Add Nets Demand] Elapsed real time: 0:00:00 
+[End of Add Nets Demand] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Add Nets Demand] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Add Nets Demand] Total (MB): Used   32  Alloctr   33  Proc 8359 
+Number of user frozen nets = 0
+Timing criticality report: total 280 (93.65)% critical nets.
+   Number of criticality 1 nets = 231 (77.26)%
+   Number of criticality 2 nets = 32 (10.70)%
+   Number of criticality 3 nets = 11 (3.68)%
+   Number of criticality 4 nets = 4 (1.34)%
+   Number of criticality 5 nets = 2 (0.67)%
+Information: RC layer preference is turned on for this design. (ZRT-613)
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    2  Alloctr    2  Proc    0 
+[End of Build Data] Total (MB): Used   32  Alloctr   33  Proc 8359 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 25 gCells x 25 gCells
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:00 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Blocked Pin Detection] Stage (MB): Used  176  Alloctr  176  Proc  147 
+[End of Blocked Pin Detection] Total (MB): Used  208  Alloctr  209  Proc 8507 
+Information: Using 1 threads for routing. (ZRT-444)
+Information: Multiple gcell levels ON
+Information: Buffer distance is estimated to be ~862.0000um (515 gCells)
+
+Start GR phase 0
+Number of partitions: 1 (1 x 1)
+Size of partitions: 25 gCells x 25 gCells
+[rtAllBotParts] Elapsed real time: 0:00:00 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:00 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Initial Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Initial Routing] Total (MB): Used  208  Alloctr  209  Proc 8507 
+Initial. Routing result:
+Initial. Both Dirs: Dmd-Cap  =     0 Max = 0 GRCs =     0 (0.00%)
+Initial. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. V routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. Both Dirs: Overflow =    10 Max = 5 GRCs =     6 (0.48%)
+Initial. H routing: Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.80%)
+Initial. V routing: Overflow =     5 Max = 5 (GRCs =  1) GRCs =     1 (0.16%)
+Initial. M1         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M2         Overflow =     5 Max = 5 (GRCs =  1) GRCs =     1 (0.16%)
+Initial. M3         Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.80%)
+Initial. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+
+Density distribution:
+Layer    0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  > 1.2 
+M1       95.3 4.32 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.32 0.00 0.00 0.00
+M2       36.1 17.6 9.92 14.5 8.80 7.04 4.00 1.12 0.32 0.16 0.16 0.00 0.00 0.16
+M3       26.0 19.3 0.64 17.1 0.00 5.92 15.8 0.16 9.92 0.00 4.16 0.00 0.80 0.00
+M4       91.0 8.48 0.32 0.16 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M5       95.3 0.00 0.00 1.92 0.00 1.44 1.28 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M6       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M7       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M8       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M9       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+MRDL     100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Total    84.4 4.98 1.09 3.38 0.88 1.44 2.11 0.13 1.02 0.02 0.46 0.00 0.08 0.02
+
+
+Initial. Total Wire Length = 21.34
+Initial. Layer M1 wire length = 0.00
+Initial. Layer M2 wire length = 4.37
+Initial. Layer M3 wire length = 16.98
+Initial. Layer M4 wire length = 0.00
+Initial. Layer M5 wire length = 0.00
+Initial. Layer M6 wire length = 0.00
+Initial. Layer M7 wire length = 0.00
+Initial. Layer M8 wire length = 0.00
+Initial. Layer M9 wire length = 0.00
+Initial. Layer MRDL wire length = 0.00
+Initial. Total Number of Contacts = 42
+Initial. Via VIA12SQ_C count = 22
+Initial. Via VIA23SQ_C count = 20
+Initial. Via VIA34SQ_C count = 0
+Initial. Via VIA45SQ_C count = 0
+Initial. Via VIA56SQ_C count = 0
+Initial. Via VIA67SQ_C count = 0
+Initial. Via VIA78SQ_C count = 0
+Initial. Via VIA89_C count = 0
+Initial. Via VIA9RDL count = 0
+Initial. completed.
+
+Start GR phase 1
+Sat Apr  4 10:55:02 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 25 gCells x 25 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:00 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used  208  Alloctr  209  Proc 8507 
+phase1. Routing result:
+phase1. Both Dirs: Dmd-Cap  =     0 Max = 0 GRCs =     0 (0.00%)
+phase1. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. V routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. Both Dirs: Overflow =    10 Max = 5 GRCs =     6 (0.48%)
+phase1. H routing: Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.80%)
+phase1. V routing: Overflow =     5 Max = 5 (GRCs =  1) GRCs =     1 (0.16%)
+phase1. M1         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M2         Overflow =     5 Max = 5 (GRCs =  1) GRCs =     1 (0.16%)
+phase1. M3         Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.80%)
+phase1. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+
+Density distribution:
+Layer    0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  > 1.2 
+M1       95.3 4.32 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.32 0.00 0.00 0.00
+M2       36.1 17.6 9.92 14.5 8.80 7.04 4.00 1.12 0.32 0.16 0.16 0.00 0.00 0.16
+M3       26.0 19.3 0.64 17.1 0.00 5.92 15.8 0.16 9.92 0.00 4.16 0.00 0.80 0.00
+M4       91.0 8.48 0.32 0.16 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M5       95.3 0.00 0.00 1.92 0.00 1.44 1.28 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M6       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M7       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M8       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M9       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+MRDL     100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Total    84.4 4.98 1.09 3.38 0.88 1.44 2.11 0.13 1.02 0.02 0.46 0.00 0.08 0.02
+
+
+phase1. Total Wire Length = 21.34
+phase1. Layer M1 wire length = 0.00
+phase1. Layer M2 wire length = 4.37
+phase1. Layer M3 wire length = 16.98
+phase1. Layer M4 wire length = 0.00
+phase1. Layer M5 wire length = 0.00
+phase1. Layer M6 wire length = 0.00
+phase1. Layer M7 wire length = 0.00
+phase1. Layer M8 wire length = 0.00
+phase1. Layer M9 wire length = 0.00
+phase1. Layer MRDL wire length = 0.00
+phase1. Total Number of Contacts = 42
+phase1. Via VIA12SQ_C count = 22
+phase1. Via VIA23SQ_C count = 20
+phase1. Via VIA34SQ_C count = 0
+phase1. Via VIA45SQ_C count = 0
+phase1. Via VIA56SQ_C count = 0
+phase1. Via VIA67SQ_C count = 0
+phase1. Via VIA78SQ_C count = 0
+phase1. Via VIA89_C count = 0
+phase1. Via VIA9RDL count = 0
+phase1. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:00 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Whole Chip Routing] Stage (MB): Used  178  Alloctr  178  Proc  147 
+[End of Whole Chip Routing] Total (MB): Used  208  Alloctr  209  Proc 8507 
+
+Congestion utilization per direction:
+Average vertical track utilization   = 13.31 %
+Peak    vertical track utilization   = 73.68 %
+Average horizontal track utilization = 15.31 %
+Peak    horizontal track utilization = 75.00 %
+
+[End of Global Routing] Elapsed real time: 0:00:00 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Global Routing] Stage (MB): Used  177  Alloctr  177  Proc  147 
+[End of Global Routing] Total (MB): Used  208  Alloctr  209  Proc 8507 
+Updating congestion ...
+Updating congestion ...
+[End of dbOut] Elapsed real time: 0:00:00 
+[End of dbOut] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of dbOut] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of dbOut] Total (MB): Used   59  Alloctr   60  Proc 8507 
+[ECO: GR] Elapsed real time: 0:00:00 
+[ECO: GR] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: GR] Stage (MB): Used   36  Alloctr   36  Proc  147 
+[ECO: GR] Total (MB): Used   59  Alloctr   60  Proc 8507 
+
+Start track assignment
+
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.track.*'
+track.crosstalk_driven                                  :        true                
+track.timing_driven                                     :        true                
+
+Information: Using 1 threads for routing. (ZRT-444)
+Information: RC layer preference is turned on for this design. (ZRT-613)
+
+[Track Assign: TA init] Elapsed real time: 0:00:00 
+[Track Assign: TA init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: TA init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: TA init] Total (MB): Used   23  Alloctr   23  Proc 8507 
+
+Start initial assignment
+
+Assign Horizontal partitions, iteration 0 
+Routed partition 1/13       
+Routed partition 2/13       
+Routed partition 3/13       
+Routed partition 4/13       
+Routed partition 5/13       
+Routed partition 6/13       
+Routed partition 7/13       
+Routed partition 8/13       
+Routed partition 9/13       
+Routed partition 10/13      
+Routed partition 11/13      
+Routed partition 12/13      
+Routed partition 13/13      
+
+Assign Vertical partitions, iteration 0 
+Routed partition 1/13       
+Routed partition 2/13       
+Routed partition 3/13       
+Routed partition 4/13       
+Routed partition 5/13       
+Routed partition 6/13       
+Routed partition 7/13       
+Routed partition 8/13       
+Routed partition 9/13       
+Routed partition 10/13      
+Routed partition 11/13      
+Routed partition 12/13      
+Routed partition 13/13      
+
+Number of wires with overlap after iteration 0 = 47 of 91
+
+
+[Track Assign: Iteration 0] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: Iteration 0] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Iteration 0] Total (MB): Used   23  Alloctr   24  Proc 8507 
+
+Reroute to fix overlaps (iter = 1)
+
+Assign Horizontal partitions, iteration 1 
+Routed partition 1/13       
+Routed partition 2/13       
+Routed partition 3/13       
+Routed partition 4/13       
+Routed partition 5/13       
+Routed partition 6/13       
+Routed partition 7/13       
+Routed partition 8/13       
+Routed partition 9/13       
+Routed partition 10/13      
+Routed partition 11/13      
+Routed partition 12/13      
+Routed partition 13/13      
+
+Assign Vertical partitions, iteration 1 
+Routed partition 1/13       
+Routed partition 2/13       
+Routed partition 3/13       
+Routed partition 4/13       
+Routed partition 5/13       
+Routed partition 6/13       
+Routed partition 7/13       
+Routed partition 8/13       
+Routed partition 9/13       
+Routed partition 10/13      
+Routed partition 11/13      
+Routed partition 12/13      
+Routed partition 13/13      
+
+[Track Assign: Iteration 1] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 1] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: Iteration 1] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Iteration 1] Total (MB): Used   23  Alloctr   24  Proc 8507 
+
+Number of wires with overlap after iteration 1 = 40 of 81
+
+
+Wire length and via report:
+---------------------------
+Number of M1 wires: 17            : 0
+Number of M2 wires: 36           VIA12SQ_C: 30
+Number of M3 wires: 28           VIA23SQ_C: 34
+Number of M4 wires: 0            VIA34SQ_C: 0
+Number of M5 wires: 0            VIA45SQ_C: 0
+Number of M6 wires: 0            VIA56SQ_C: 0
+Number of M7 wires: 0            VIA67SQ_C: 0
+Number of M8 wires: 0            VIA78SQ_C: 0
+Number of M9 wires: 0            VIA89_C: 0
+Number of MRDL wires: 0                  VIA9RDL: 0
+Total number of wires: 81                vias: 64
+
+Total M1 wire length: 4.0
+Total M2 wire length: 16.1
+Total M3 wire length: 22.5
+Total M4 wire length: 0.0
+Total M5 wire length: 0.0
+Total M6 wire length: 0.0
+Total M7 wire length: 0.0
+Total M8 wire length: 0.0
+Total M9 wire length: 0.0
+Total MRDL wire length: 0.0
+Total wire length: 42.6
+
+Longest M1 wire length: 0.6
+Longest M2 wire length: 1.8
+Longest M3 wire length: 1.5
+Longest M4 wire length: 0.0
+Longest M5 wire length: 0.0
+Longest M6 wire length: 0.0
+Longest M7 wire length: 0.0
+Longest M8 wire length: 0.0
+Longest M9 wire length: 0.0
+Longest MRDL wire length: 0.0
+
+
+[Track Assign: Done] Elapsed real time: 0:00:00 
+[Track Assign: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: Done] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Done] Total (MB): Used   23  Alloctr   23  Proc 8507 
+[ECO: CDR] Elapsed real time: 0:00:00 
+[ECO: CDR] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: CDR] Stage (MB): Used   19  Alloctr   20  Proc  147 
+[ECO: CDR] Total (MB): Used   23  Alloctr   23  Proc 8507 
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :        true                
+detail.eco_route_use_soft_spacing_for_timing_optimization:       true                
+detail.timing_driven                                    :        true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+Total number of nets = 299, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Information: Using 1 threads for routing. (ZRT-444)
+Start DR iteration 0: uniform partition
+Routed  1/9 Partitions, Violations =    0
+Routed  2/9 Partitions, Violations =    0
+Routed  3/9 Partitions, Violations =    0
+Routed  4/9 Partitions, Violations =    2
+Routed  5/9 Partitions, Violations =    2
+Routed  6/9 Partitions, Violations =    3
+Routed  7/9 Partitions, Violations =    3
+Routed  8/9 Partitions, Violations =    3
+Routed  9/9 Partitions, Violations =    3
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      3
+        Less than minimum area : 2
+        Same net spacing : 1
+
+[Iter 0] Elapsed real time: 0:00:00 
+[Iter 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Iter 0] Stage (MB): Used   73  Alloctr   73  Proc   76 
+[Iter 0] Total (MB): Used   96  Alloctr   97  Proc 8583 
+
+End DR iteration 0 with 9 parts
+
+Start DR iteration 1: non-uniform partition
+Routed  1/1 Partitions, Violations =    0
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      0
+
+[Iter 1] Elapsed real time: 0:00:00 
+[Iter 1] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Iter 1] Stage (MB): Used   73  Alloctr   73  Proc   76 
+[Iter 1] Total (MB): Used   96  Alloctr   97  Proc 8583 
+
+End DR iteration 1 with 1 parts
+
+Finish DR since reached 0 DRC
+
+
+DR finished with 0 violations
+
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      0
+
+
+Total Wire Length =                    3411 micron
+Total Number of Contacts =             1923
+Total Number of Wires =                2002
+Total Number of PtConns =              309
+Total Number of Routed Wires =       1985
+Total Routed Wire Length =           3376 micron
+Total Number of Routed Contacts =       1923
+        Layer             M1 :        104 micron
+        Layer             M2 :       1514 micron
+        Layer             M3 :       1489 micron
+        Layer             M4 :         55 micron
+        Layer             M5 :         54 micron
+        Layer             M6 :         86 micron
+        Layer             M7 :         74 micron
+        Layer             M8 :          0 micron
+        Layer             M9 :          0 micron
+        Layer           MRDL :          0 micron
+        Via   VIA67SQ_C(rot) :         15
+        Via        VIA56SQ_C :         23
+        Via   VIA45SQ_C(rot) :         37
+        Via        VIA34SQ_C :         65
+        Via        VIA23SQ_C :          4
+        Via   VIA23SQ_C(rot) :        886
+        Via        VIA12SQ_C :        793
+        Via   VIA12SQ_C(rot) :         83
+        Via       VIA12BAR_C :         15
+        Via    VIA12SQ_C_2x1 :          2
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+  Total double via conversion rate    =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+
+
+
+Begin timing optimization in DR ...
+
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :        true                
+detail.eco_route_use_soft_spacing_for_timing_optimization:       true                
+detail.timing_driven                                    :        true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+[Dr init] Elapsed real time: 0:00:00 
+[Dr init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Dr init] Stage (MB): Used   10  Alloctr   10  Proc   79 
+[Dr init] Total (MB): Used   33  Alloctr   34  Proc 8586 
+
+Begin timing soft drc check ...
+
+Created 0 soft drcs
+
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      0
+[SOFT DRC] Elapsed real time: 0:00:00 
+[SOFT DRC] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[SOFT DRC] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[SOFT DRC] Total (MB): Used   33  Alloctr   34  Proc 8586 
+[DR] Elapsed real time: 0:00:00 
+[DR] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DR] Stage (MB): Used    0  Alloctr    0  Proc   79 
+[DR] Total (MB): Used   23  Alloctr   23  Proc 8586 
+[DR: Done] Elapsed real time: 0:00:00 
+[DR: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DR: Done] Stage (MB): Used    0  Alloctr    0  Proc   79 
+[DR: Done] Total (MB): Used   23  Alloctr   23  Proc 8586 
+
+
+Finished timing optimization in DR ...
+
+
+Nets that have been changed:
+Net 1 = a[7]
+Net 2 = a[6]
+Net 3 = a[5]
+Net 4 = a[4]
+Net 5 = a[3]
+Net 6 = s[1]
+Net 7 = s[0]
+Net 8 = rst
+Net 9 = net_PTECO_DRC_NET2
+Net 10 = net_PTECO_DRC_NET4
+Net 11 = mc1/HFSNET_8
+Net 12 = mc2/HFSNET_15
+Net 13 = net_PTECO_DRC_NET7
+Net 14 = net_PTECO_DRC_NET8
+Net 15 = ctosc_dly_trglat_2
+Net 16 = net_PTECO_DRC_NET1_0
+Net 17 = net_PTECO_DRC_NET2_0
+Net 18 = net_PTECO_DRC_NET3
+Net 19 = net_PTECO_DRC_NET4_0
+Net 20 = net_PTECO_DRC_NET5
+Net 21 = net_PTECO_DRC_NET6
+Net 22 = net_PTECO_DRC_NET7_0
+Net 23 = net_PTECO_DRC_NET8_0
+Net 24 = HFSNET_18
+Net 25 = mc2/HFSNET_16
+Total number of changed nets = 25 (out of 299)
+
+[DR: Done] Elapsed real time: 0:00:00 
+[DR: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DR: Done] Stage (MB): Used    0  Alloctr    0  Proc   79 
+[DR: Done] Total (MB): Used   23  Alloctr   23  Proc 8586 
+[ECO: DR] Elapsed real time: 0:00:01 
+[ECO: DR] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[ECO: DR] Stage (MB): Used   19  Alloctr   20  Proc  227 
+[ECO: DR] Total (MB): Used   23  Alloctr   23  Proc 8586 
+
+ECO Route finished with 0 open nets, of which 0 are frozen
+
+ECO Route finished with 0 violations
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      0
+
+
+
+Total Wire Length =                    3411 micron
+Total Number of Contacts =             1923
+Total Number of Wires =                2002
+Total Number of PtConns =              309
+Total Number of Routed Wires =       1985
+Total Routed Wire Length =           3376 micron
+Total Number of Routed Contacts =       1923
+        Layer             M1 :        104 micron
+        Layer             M2 :       1514 micron
+        Layer             M3 :       1489 micron
+        Layer             M4 :         55 micron
+        Layer             M5 :         54 micron
+        Layer             M6 :         86 micron
+        Layer             M7 :         74 micron
+        Layer             M8 :          0 micron
+        Layer             M9 :          0 micron
+        Layer           MRDL :          0 micron
+        Via   VIA67SQ_C(rot) :         15
+        Via        VIA56SQ_C :         23
+        Via   VIA45SQ_C(rot) :         37
+        Via        VIA34SQ_C :         65
+        Via        VIA23SQ_C :          4
+        Via   VIA23SQ_C(rot) :        886
+        Via        VIA12SQ_C :        793
+        Via   VIA12SQ_C(rot) :         83
+        Via       VIA12BAR_C :         15
+        Via    VIA12SQ_C_2x1 :          2
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+  Total double via conversion rate    =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+
+Total number of nets = 299
+0 open nets, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = antenna checking not active
+Information: Routes in non-preferred voltage areas = 0 (ZRT-559)
+
+Total Wire Length =                    3411 micron
+Total Number of Contacts =             1923
+Total Number of Wires =                2002
+Total Number of PtConns =              309
+Total Number of Routed Wires =       1985
+Total Routed Wire Length =           3376 micron
+Total Number of Routed Contacts =       1923
+        Layer             M1 :        104 micron
+        Layer             M2 :       1514 micron
+        Layer             M3 :       1489 micron
+        Layer             M4 :         55 micron
+        Layer             M5 :         54 micron
+        Layer             M6 :         86 micron
+        Layer             M7 :         74 micron
+        Layer             M8 :          0 micron
+        Layer             M9 :          0 micron
+        Layer           MRDL :          0 micron
+        Via   VIA67SQ_C(rot) :         15
+        Via        VIA56SQ_C :         23
+        Via   VIA45SQ_C(rot) :         37
+        Via        VIA34SQ_C :         65
+        Via        VIA23SQ_C :          4
+        Via   VIA23SQ_C(rot) :        886
+        Via        VIA12SQ_C :        793
+        Via   VIA12SQ_C(rot) :         83
+        Via       VIA12BAR_C :         15
+        Via    VIA12SQ_C_2x1 :          2
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+  Total double via conversion rate    =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+Topology ECO not run, no qualifying violations or in frozen nets.
+Updating the database ...
+...updated 25 nets with eco mode
+[ECO: End] Elapsed real time: 0:00:01 
+[ECO: End] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[ECO: End] Stage (MB): Used   -2  Alloctr   -2  Proc  227 
+[ECO: End] Total (MB): Used    0  Alloctr    1  Proc 8586 
+icc2_shell> check_routes
+[icc2-lic Sat Apr  4 10:55:12 2026] Command 'check_routes' requires licenses
+[icc2-lic Sat Apr  4 10:55:12 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 10:55:12 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 10:55:12 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 10:55:12 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 10:55:12 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 10:55:12 2026] Check-out of alternate set of keys directly with queueing was successful
+Cell Min-Routing-Layer = M2
+Cell Max-Routing-Layer = M7
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Warning: Net HFSNET_21 has a frontside min_layer M1 that is outside the global min/max layer range M2 - M7. (ZRT-798)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+
+
+Start checking for open nets ... 
+
+Total number of nets = 299, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+
+Check 299 nets, 0 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used   22  Alloctr   23  Proc 8586 
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :        true                
+detail.eco_route_use_soft_spacing_for_timing_optimization:       true                
+detail.timing_driven                                    :        true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 1 threads for routing. (ZRT-444)
+Checked 1/1 Partitions, Violations =    0
+[DRC CHECK] Elapsed real time: 0:00:00 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DRC CHECK] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DRC CHECK] Total (MB): Used   96  Alloctr   97  Proc 8586 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+
+DRC-SUMMARY:
+        @@@@@@@ TOTAL VIOLATIONS =      0
+
+
+Total Wire Length =                    3411 micron
+Total Number of Contacts =             1923
+Total Number of Wires =                2013
+Total Number of PtConns =              309
+Total Number of Routed Wires =       1996
+Total Routed Wire Length =           3376 micron
+Total Number of Routed Contacts =       1923
+        Layer             M1 :        104 micron
+        Layer             M2 :       1514 micron
+        Layer             M3 :       1489 micron
+        Layer             M4 :         55 micron
+        Layer             M5 :         54 micron
+        Layer             M6 :         86 micron
+        Layer             M7 :         74 micron
+        Layer             M8 :          0 micron
+        Layer             M9 :          0 micron
+        Layer           MRDL :          0 micron
+        Via   VIA67SQ_C(rot) :         15
+        Via        VIA56SQ_C :         23
+        Via   VIA45SQ_C(rot) :         37
+        Via        VIA34SQ_C :         65
+        Via        VIA23SQ_C :          4
+        Via   VIA23SQ_C(rot) :        886
+        Via        VIA12SQ_C :        793
+        Via   VIA12SQ_C(rot) :         83
+        Via       VIA12BAR_C :         15
+        Via    VIA12SQ_C_2x1 :          2
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+  Total double via conversion rate    =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.10% (2 / 1923 vias)
+ 
+    Layer VIA1       =  0.22% (2      / 893     vias)
+        Weight 1     =  0.22% (2       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 99.78% (891     vias)
+    Layer VIA2       =  0.00% (0      / 890     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (890     vias)
+    Layer VIA3       =  0.00% (0      / 65      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (65      vias)
+    Layer VIA4       =  0.00% (0      / 37      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (37      vias)
+    Layer VIA5       =  0.00% (0      / 23      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (23      vias)
+    Layer VIA6       =  0.00% (0      / 15      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (15      vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 299, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+
+icc2_shell> check_lvs
+Information: Using 1 threads for LVS
+[Check Short] Stage 1   Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 1-2 Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2   Elapsed =    0:00:00, CPU =    0:00:00
+Detected more than 20 short violations. Skip checking short violations
+[Check Short] Stage 3   Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] End       Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] Init        Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 10%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 20%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 30%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 40%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 50%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 60%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 70%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 80%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 90%         Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] All nets are submitted.
+[Check Net] 100%        Elapsed =    0:00:00, CPU =    0:00:00
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Net2: VSS. BBox: (1.4560 2.6420)(2.6720 2.7190). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF6. Cell2: mc2/HFSBUF_649_166. BBox: (2.6710 5.9850)(2.6730 6.0470). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF6. Cell2: mc2/HFSBUF_649_166. BBox: (2.6710 4.3130)(2.6730 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: HFSINV_734_171. Cell2: U_PTECO_DRC_BUF6. BBox: (2.6710 4.3130)(2.6730 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: mc2/HFSBUF_649_166. BBox: (2.6710 4.3130)(2.6730 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF6. Cell2: boundarycellendcapSHFILL3_RVT177. BBox: (1.4550 4.3130)(1.4570 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF6. Cell2: boundarycellendcapSHFILL3_RVT176. BBox: (1.4550 4.3130)(1.4570 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT177. BBox: (1.4550 4.3130)(1.4570 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT176. BBox: (1.4550 4.3130)(1.4570 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: U_PTECO_DRC_BUF6. BBox: (1.4560 4.3140)(2.6720 4.3740). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF6. Net2: VDD. BBox: (1.4560 4.3140)(2.6720 4.3910). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Net2: VDD. BBox: (1.4560 4.2970)(2.6720 4.3740). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: HFSINV_734_171. Cell2: U_PTECO_DRC_BUF3. BBox: (2.6710 4.3130)(2.6730 4.3750). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: HFSINV_734_171. Cell2: U_PTECO_DRC_BUF3. BBox: (2.6710 2.6410)(2.6730 2.7030). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Net2: VSS. BBox: (2.5450 2.6420)(2.6550 2.7020). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT91. BBox: (2.3680 2.6420)(2.6720 2.7020). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT90. BBox: (1.9120 2.6420)(2.3680 2.7020). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT176. BBox: (1.4550 2.6410)(1.4570 2.7030). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT89. BBox: (1.4560 2.6420)(1.9120 2.7020). Layer: M1. (RT-586)
+Information: Detected short violation. Cell1: U_PTECO_DRC_BUF3. Cell2: boundarycellendcapSHFILL3_RVT88. BBox: (1.4550 2.6410)(1.4570 2.7030). Layer: M1. (RT-586)
+
+===============================================================
+    Maximum number of violations is set to 20
+    Abort checking when more than 20 violations are found
+    All violations might not be found.
+===============================================================
+Total number of input nets is 313.
+Total number of short violations is 20.
+Total number of open nets is 0.
+Total number of floating route violations is 0.
+
+Elapsed =    0:00:00, CPU =    0:00:00
+1
+icc2_shell> create_stdcell_fillers  -lib_cells { */SHFILL64_LVT */SHFILL3_LVT */SHFILL2_LVT */SHFILL1_LVT }
+[icc2-lic Sat Apr  4 12:25:45 2026] Command 'create_stdcell_fillers' requires licenses
+[icc2-lic Sat Apr  4 12:25:45 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 12:25:45 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 12:25:45 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 12:25:45 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:25:45 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 12:25:45 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: The command 'create_stdcell_fillers' cleared the undo history. (UNDO-016)
+CHF: Filler insertion auto mode id 0, current filler mode 0, M0M1Routing = 0 
+* Disjointed site row process : FALSE
+INFO:: begin filler insertions...
+CHF::NPL_CHKQUERY_PNET checking turned off by default
+master SHFILL64_LVT has site unit
+master SHFILL3_LVT has site unit
+master SHFILL2_LVT has site unit
+master SHFILL1_LVT has site unit
+ Use site unit (1520)
+Warning: filler ref cell SHFILL64_LVT not marked filler type. (CHF-011)
+Warning: filler ref cell SHFILL3_LVT not marked filler type. (CHF-011)
+Warning: filler ref cell SHFILL2_LVT not marked filler type. (CHF-011)
+Warning: filler ref cell SHFILL1_LVT not marked filler type. (CHF-011)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+        place.legalize.enable_prerouted_net_check: 1
+        place.legalize.num_tracks_for_access_check: 1
+        place.legalize.use_eol_spacing_for_access_check: 0
+        place.legalize.allow_touch_track_for_access_check: 1
+        place.legalize.reduce_conservatism_in_eol_check: 0
+        place.legalize.preroute_shape_merge_distance: 0.0
+        place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 233 total shapes.
+Layer M2: cached 156 shapes out of 1509 total shapes.
+Cached 312 vias out of 3100 total vias.
+CHF: loading design...
+CHF:: Loading blkInsts from NDM...
+CHF:: Building row/inst relations...
+INFO:: Use fillers in order(1000): SHFILL64_LVT (64 x 1), SHFILL3_LVT (3 x 1), SHFILL2_LVT (2 x 1), SHFILL1_LVT (1 x 1), 
+        10% complete ...
+        60% complete ...
+        80% complete ...
+Regular Filler Insertion Complete
+CHF:: Create all new fillers...
+... 0 of regular filler SHFILL64_LVT inserted
+... 769 of regular filler SHFILL3_LVT inserted
+... 87 of regular filler SHFILL2_LVT inserted
+... 93 of regular filler SHFILL1_LVT inserted
+icc2_shell> #Perform Logical Connections
+icc2_shell> connect_pg_net -net VSS [get_pins */VSS]
+1
+icc2_shell> connect_pg_net -net VDD [get_pins */VDD]
+1
+icc2_shell> # Delete the filler cells that have routing DRC violations
+icc2_shell> remove_stdcell_fillers_with_violation
+[icc2-lic Sat Apr  4 12:26:08 2026] Command 'remove_stdcell_fillers_with_violation' requires licenses
+[icc2-lic Sat Apr  4 12:26:08 2026] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Apr  4 12:26:08 2026] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Apr  4 12:26:08 2026] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Apr  4 12:26:08 2026] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Apr  4 12:26:08 2026] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Apr  4 12:26:08 2026] Check-out of alternate set of keys directly with queueing was successful
+Information: The command 'remove_stdcell_fillers_with_violation' cleared the undo history. (UNDO-016)
+Cell Min-Routing-Layer = M2
+Cell Max-Routing-Layer = M7
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Warning: Net HFSNET_21 has a frontside min_layer M1 that is outside the global min/max layer range M2 - M7. (ZRT-798)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :        true                
+common.global_max_layer_mode                            :        soft                
+common.global_min_layer_mode                            :        allow_pin_connection
+common.verbose_level                                    :        0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :        false               
+detail.eco_route_use_soft_spacing_for_timing_optimization:       true                
+detail.timing_driven                                    :        true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+[Start Removing Filler Cells] Elapsed real time: 0:00:00 
+[Start Removing Filler Cells] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Start Removing Filler Cells] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Start Removing Filler Cells] Total (MB): Used   33  Alloctr   33  Proc 8587 
+
+Begin Filler DRC check ...
+
+Information: Using 1 threads for routing. (ZRT-444)
+Partition 1, Fillers with Violations = 531
+[End Removing Filler Cells] Elapsed real time: 0:00:00 
+[End Removing Filler Cells] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End Removing Filler Cells] Stage (MB): Used   52  Alloctr   52  Proc    0 
+[End Removing Filler Cells] Total (MB): Used   85  Alloctr   86  Proc 8587 
+Updating the database ...
+Delete xofiller!SHFILL2_LVT!x34320y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x72320y26720 due to Short violation
+Delete xofiller!SHFILL1_LVT!x76880y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x87520y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x92080y26720 due to Short violation
+Delete xofiller!SHFILL2_LVT!x96640y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x120960y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x125520y26720 due to Short violation
+Delete xofiller!SHFILL2_LVT!x142240y26720 due to Diff net spacing violation
+Delete xofiller!SHFILL2_LVT!x169600y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x216720y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x221280y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x225840y26720 due to Short violation
+Delete xofiller!SHFILL1_LVT!x230400y26720 due to Short violation
+Delete xofiller!SHFILL3_LVT!x241040y26720 due to Short violation
+Delete xofiller!SHFILL2_LVT!x72320y43440 due to Short violation
+Delete xofiller!SHFILL2_LVT!x96640y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x117920y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x140720y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x145280y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x149840y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x187840y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x288160y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x292720y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x297280y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x301840y43440 due to Short violation
+Delete xofiller!SHFILL2_LVT!x306400y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x314000y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x318560y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x323120y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x327680y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x332240y43440 due to Short violation
+Delete xofiller!SHFILL1_LVT!x336800y43440 due to Short violation
+Delete xofiller!SHFILL3_LVT!x355040y43440 due to Short violation
+Delete xofiller!SHFILL2_LVT!x35840y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x46480y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x51040y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x55600y60160 due to Short violation
+Delete xofiller!SHFILL2_LVT!x60160y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x73840y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x78400y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x82960y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x87520y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x92080y60160 due to Short violation
+Delete xofiller!SHFILL2_LVT!x96640y60160 due to Short violation
+Delete xofiller!SHFILL2_LVT!x117920y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x165040y60160 due to Short violation
+Delete xofiller!SHFILL1_LVT!x169600y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x187840y60160 due to Short violation
+Delete xofiller!SHFILL3_LVT!x192400y60160 due to Short violation
+Reporting for the first 50 deleted cells
+Deleted 531 cell instances
+Information: The net parasitics of block alu are cleared. (TIM-123)
+icc2_shell> set_app_options  -name signoff.create_metal_fill.runset -value ./saed32nm_1p9m_mfill_rules.rs
+signoff.create_metal_fill.runset ./saed32nm_1p9m_mfill_rules.rs
+icc2_shell> signoff_create_metal_fill
+Running ICV version check
+ICV version check ok.
+Num filler cells found = 258, skipped = 0
+Warning: Attribute 'technology_node' does not exist on design alu (ATTR-3)
+Saving top-block before calling ICV
+Information: Saving block 'lib_vac_26:route_done.design'
+
+Start to run ICV ...
+Running new impl for popen..
+............................................. 5% complete [0:00:02]
+............................................. 10% complete [0:00:05]
+............................................. 25% complete [0:00:05]
+............................................. 35% complete [0:00:06]
+............................................. 45% complete [0:00:06]
+............................................. 60% complete [0:00:06]
+............................................. 70% complete [0:00:06]
+............................................. 80% complete [0:00:06]
+............................................. 90% complete [0:00:07]
+....................Updated tech file has been written at: /home/userdata/23bec0276/vac_26/signoff_fill_run/icv_run_1/tech.tf
+
+ICV is done!
+Run status:
+Fills created successfully. For more details, see /home/userdata/23bec0276/vac_26/signoff_fill_run/icv_run_1/signoff_create_metal_fill.log
+Overall engine Time=0:00:24 Highest command Mem=0.071 GB
+1
+icc2_shell> create_utilization_configuration -scope block core_utilization -include {all}
+{core_utilization}
+icc2_shell> report_utilization -config core_utilization
+****************************************
+Report : report_utilization
+Design : alu
+Version: V-2023.12-SP4
+Date   : Sat Apr  4 12:27:35 2026
+****************************************
+Utilization Ratio:                      0.7662
+Utilization options:
+ - Area calculation based on:           core_area of block route_done
+ - Categories of objects excluded:      None
+Total Area:                             1531.4717
+Total Capacity Area:                    1531.4717
+Total Area of cells:                    1173.3828
+
+0.7662
+icc2_shell> write_gds alu_final.gds
+1
+icc2_shell> exit
+icc2_shell> exit
+Maximum memory usage for this session: 957.75 MB
+Maximum memory usage for this session including child processes: 2214.96 MB
+CPU usage for this session:     81 seconds (  0.02 hours)
+Elapsed time for this session:  10164 seconds (  2.82 hours)
+Thank you for using IC Compiler II.
+

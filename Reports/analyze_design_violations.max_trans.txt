@@ -1,0 +1,421 @@
+****************************************
+Report : Violation analysis
+Design : alu
+Block  : lib_vac_26:floorplan_done.design
+Version: V-2023.12-SP4
+Date   : Sun Mar 29 14:51:39 2026
+****************************************
+
+  Detect 152 violating nets.
+      Worst: -1.809      Total: -45.683      Average: -0.301
+  109 violating nets are categorized.
+      Worst: -1.809      Total: -36.131      Average: -0.331
+  43 violating nets are uncategorized.
+      Worst: -1.424      Total: -9.552      Average: -0.222
+
+  Detect 436 violating pins.
+      Worst: -1.809      Total: -128.629      Average: -0.295
+  239 violating pins are categorized.
+      Worst: -1.809      Total: -83.752      Average: -0.350
+  197 violating pins are uncategorized.
+      Worst: -1.424      Total: -44.877      Average: -0.228
+
+  ****** Unfixable max_trans violations due to design and user constraints ******
+  category                                                     Net-cnt    Net-wst    Net-tot    Net-% | Pin-cnt    Pin-wst    Pin-tot    Pin-%
+  -----------------                                            -------    -------    -------    ----- | -------    -------    -------    -----
+  * category  DRC1: Entire net is dont_touch(D)                      0
+  * category  DRC2: Net between pad cell and port(PAD)               0
+  * category  DRC3: Tristate nets(TR)                                0
+  * category  DRC4: Nets with multiple drivers(MD)                   0
+  * category  DRC5: Nets in read-only sub blocks(RO)                 0
+  * category  DRC6: Nets are highly blocked(BLK)                     0
+  * category  DRC7: Nets with port far from the core area(FP)        0
+  * category  DRC8: Large input transition of driver(LI)           109     -1.809    -36.131   79.09% |     239     -1.809    -83.752   65.11%
+
+  ****** Clock network ******
+  -----------------                                            -------    -------    -------    ----- | -------    -------    -------    -----
+  * category  DRC9: Clock is used as clock only(COC)                 0
+  * category  DRC10: Clock is used as data path only(COD)            0
+  * category  DRC11: Clock is used as clock and data(CAD)            0
+  * category  DRC12: Clock is used as others(CO)                     0
+
+  ****** Remaining uncategorized fixable violations ******
+  -----------------                                            -------    -------    -------    ----- | -------    -------    -------    -----
+  * category  DRC13: Net segment is locally multi-driven(LMD)        0
+  * category  DRC14: Net is crossing high density area(DEN)          0
+  * category  DRC15: Net is partially blocked(PB)                    0
+  * category  DRC16: Connect to excluded cell of XMB(XME)            0
+  * category  DRC17: Connect to excluded cell of HMB(HME)            0
+  * category  DRC18: Nets across different exclusive MBs(DXM)        0
+  * category  DRC19: Nets across different hard MBs(DHM)             0
+  * category  DRC20: Some segments of net are dont_touch(PD)         0
+  * category  DRC21: High fanout nets(> 40)(HF)                      0
+  * category  DRC22: Nets crossing different voltage areas(MV)       0
+  * category  DRC23: Nets with small violation(> -0.005)(S)          5     -0.004     -0.015    0.03% |      14     -0.004     -0.040    0.03%
+  * category  DRC24: Nets are too short(TS)                          9     -1.230     -2.764    6.05% |      29     -1.230     -8.890    6.91%
+  * category  DRC25: Nets are long(> 400.0um)(LN)                    0
+  * category  DRC26: Other violations(OV)                           29     -1.424     -6.774   14.83% |     154     -1.424    -35.947   27.95%
+
+  ****** Remaining violations distributed by slack ******
+  -0.100 >= slack > -~                                              21     -1.424     -8.760   19.18% |      99     -1.424    -41.021   31.89%
+  -0.050 >= slack > -0.100                                           7     -0.088     -0.554    1.21% |      35     -0.088     -2.777    2.16%
+  -0.020 >= slack > -0.050                                           4     -0.039     -0.136    0.30% |      16     -0.039     -0.544    0.42%
+  -0.010 >= slack > -0.020                                           4     -0.019     -0.070    0.15% |      23     -0.019     -0.403    0.31%
+  -0.005 >= slack > -0.010                                           2     -0.010     -0.019    0.04% |      10     -0.010     -0.093    0.07%
+   0.000 >= slack > -0.005                                           5     -0.004     -0.015    0.03% |      14     -0.004     -0.040    0.03%
+
+  ****** Remaining violations distributed by fanout ******
+     100 <= fanout < ~                                               0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+      40 <= fanout < 100                                             0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+      20 <= fanout <  40                                             0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+      10 <= fanout <  20                                             0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+       5 <= fanout <  10                                            11     -0.710     -1.897    4.15% |      87     -0.710    -16.783   13.05%
+       0 <= fanout <   5                                            32     -1.424     -7.656   16.76% |     110     -1.424    -28.094   21.84%
+
+  ****** Remaining violations distributed by length ******
+   800.0 <= length < ~                                               0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+   400.0 <= length <  800.0                                          0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+   200.0 <= length <  400.0                                          0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+   100.0 <= length <  200.0                                          0      0.000      0.000   -0.00% |       0      0.000      0.000   -0.00%
+     0.0 <= length <  100.0                                         43     -1.424     -9.552   20.91% |     197     -1.424    -44.877   34.89%
+
+  ****** Remaining violations distributed by constraint ******
+  cstr = 0.400                                                                                        |     197     -1.424    -44.877   34.89%
+
+  Top 10 Violations:
+  # 1: agtb, -1.809.(LI)
+  # 2: ab/cb/n29, -1.686.(LI)
+  # 3: ab/cb/n45, -1.424.(OV)
+  # 4: ab/cb/n30, -1.337.(LI)
+  # 5: ab/cb/n43, -1.230.(TS)
+  # 6: ab/cb/n35, -1.091.(LI)
+  # 7: ab/cb/n36, -1.018.(LI)
+  # 8: l_out[2], -1.016.(LI)
+  # 9: ab/cb/n37, -1.011.(LI)
+  #10: ab/cb/n31, -0.955.(LI)
+
+  ****** Unfixable max_trans violations due to design and user constraints ******
+  
+* category  DRC8: Large input transition of driver(LI)          109     -1.809    -36.131   79.09% |     239     -1.809    -83.752   65.11%
+** Net name & the worst violating pin name                                        constraint    slack    scenario **
+  ---------------------------------------                                         ----------    -----    --------
+  agtb
+    Worst Pin: ab/cb/U55/Y                                                            0.400,   -1.809,   func_fast
+  ab/cb/n29
+    Worst Pin: ab/cb/U49/Y                                                            0.400,   -1.686,   func_fast
+  ab/cb/n30
+    Worst Pin: ab/cb/U45/Y                                                            0.400,   -1.337,   func_fast
+  ab/cb/n35
+    Worst Pin: ab/cb/U32/Y                                                            0.400,   -1.091,   func_slow
+  ab/cb/n36
+    Worst Pin: ab/cb/U51/Y                                                            0.400,   -1.018,   func_fast
+  l_out[2]
+    Worst Pin: lb/U64/Y                                                               0.400,   -1.016,   func_fast
+  ab/cb/n37
+    Worst Pin: ab/cb/U31/Y                                                            0.400,   -1.011,   func_slow
+  ab/cb/n31
+    Worst Pin: ab/cb/U43/Y                                                            0.400,   -0.955,   func_fast
+  l_out[3]
+    Worst Pin: lb/U46/Y                                                               0.400,   -0.941,   func_fast
+  lb/n14
+    Worst Pin: lb/U3/Y                                                                0.400,   -0.885,   func_slow
+  lb/n45
+    Worst Pin: lb/U9/Y                                                                0.400,   -0.837,   func_fast
+  l_out[5]
+    Worst Pin: lb/U35/Y                                                               0.400,   -0.830,   func_fast
+  lb/n8
+    Worst Pin: lb/U6/Y                                                                0.400,   -0.829,   func_fast
+  l_out[4]
+    Worst Pin: lb/U40/Y                                                               0.400,   -0.809,   func_slow
+  lb/n48
+    Worst Pin: lb/U15/Y                                                               0.400,   -0.786,   func_fast
+  lb/n26
+    Worst Pin: lb/U4/Y                                                                0.400,   -0.747,   func_fast
+  lb/n33
+    Worst Pin: lb/U2/Y                                                                0.400,   -0.730,   func_fast
+  lb/n56
+    Worst Pin: lb/U7/Y                                                                0.400,   -0.729,   func_fast
+  lb/n39
+    Worst Pin: lb/U8/Y                                                                0.400,   -0.692,   func_fast
+  lb/n20
+    Worst Pin: lb/U5/Y                                                                0.400,   -0.676,   func_fast
+  l_out[0]
+    Worst Pin: lb/U58/Y                                                               0.400,   -0.668,   func_slow
+  ab/cb/n47
+    Worst Pin: ab/cb/U46/Y                                                            0.400,   -0.642,   func_fast
+  ab/cb/n25
+    Worst Pin: ab/cb/U39/Y                                                            0.400,   -0.602,   func_slow
+  l_out[6]
+    Worst Pin: lb/U29/Y                                                               0.400,   -0.487,   func_slow
+  l_out[7]
+    Worst Pin: lb/U23/Y                                                               0.400,   -0.473,   func_slow
+  ab/cb/n24
+    Worst Pin: ab/cb/U44/Y                                                            0.400,   -0.429,   func_fast
+  aeqb
+    Worst Pin: ab/cb/U50/Y                                                            0.400,   -0.380,   func_slow
+  lb/n5
+    Worst Pin: lb/U17/Y                                                               0.400,   -0.375,   func_fast
+  lb/n53
+    Worst Pin: lb/U61/Y                                                               0.400,   -0.353,   func_slow
+  sb/N19
+    Worst Pin: sb/U15/Y                                                               0.400,   -0.312,   func_slow
+  sb/N12
+    Worst Pin: sb/U8/Y                                                                0.400,   -0.304,   func_fast
+  lb/n12
+    Worst Pin: lb/U26/Y                                                               0.400,   -0.296,   func_fast
+  l_out[1]
+    Worst Pin: lb/U52/Y                                                               0.400,   -0.286,   func_slow
+  altb
+    Worst Pin: ab/cb/U42/Y                                                            0.400,   -0.272,   func_fast
+  lb/n18
+    Worst Pin: lb/U32/Y                                                               0.400,   -0.268,   func_slow
+  f[6]
+    Worst Pin: rb/out_reg_6_/Q                                                        0.400,   -0.257,   func_fast
+  lb/n43
+    Worst Pin: lb/U55/Y                                                               0.400,   -0.254,   func_fast
+  f[7]
+    Worst Pin: rb/out_reg_7_/Q                                                        0.400,   -0.254,   func_slow
+  lb/n24
+    Worst Pin: lb/U38/Y                                                               0.400,   -0.253,   func_slow
+  lb/n31
+    Worst Pin: lb/U43/Y                                                               0.400,   -0.250,   func_slow
+  f[1]
+    Worst Pin: rb/out_reg_1_/Q                                                        0.400,   -0.238,   func_slow
+  lb/n37
+    Worst Pin: lb/U49/Y                                                               0.400,   -0.235,   func_fast
+  ab/cb/n40
+    Worst Pin: ab/cb/U52/Y                                                            0.400,   -0.217,   func_fast
+  ab/cb/n48
+    Worst Pin: ab/cb/U53/Y                                                            0.400,   -0.214,   func_slow
+  ab/cb/n23
+    Worst Pin: ab/cb/U18/Y                                                            0.400,   -0.209,   func_slow
+  lb/n27
+    Worst Pin: lb/U39/Y                                                               0.400,   -0.206,   func_fast
+  f[0]
+    Worst Pin: rb/out_reg_0_/Q                                                        0.400,   -0.206,   func_slow
+  lb/n15
+    Worst Pin: lb/U28/Y                                                               0.400,   -0.204,   func_fast
+  lb/n9
+    Worst Pin: lb/U21/Y                                                               0.400,   -0.202,   func_slow
+  lb/n34
+    Worst Pin: lb/U45/Y                                                               0.400,   -0.200,   func_slow
+  lb/n21
+    Worst Pin: lb/U34/Y                                                               0.400,   -0.200,   func_fast
+  lb/n57
+    Worst Pin: lb/U63/Y                                                               0.400,   -0.200,   func_slow
+  lb/n46
+    Worst Pin: lb/U57/Y                                                               0.400,   -0.196,   func_fast
+  f[5]
+    Worst Pin: rb/out_reg_5_/Q                                                        0.400,   -0.195,   func_slow
+  lb/n40
+    Worst Pin: lb/U51/Y                                                               0.400,   -0.194,   func_slow
+  f[4]
+    Worst Pin: rb/out_reg_4_/Q                                                        0.400,   -0.194,   func_fast
+  f[3]
+    Worst Pin: rb/out_reg_3_/Q                                                        0.400,   -0.192,   func_slow
+  f[2]
+    Worst Pin: rb/out_reg_2_/Q                                                        0.400,   -0.191,   func_fast
+  a_out[6]
+    Worst Pin: ab/m2/U12/Y                                                            0.400,   -0.172,   func_slow
+  sb/N17
+    Worst Pin: sb/U13/Y                                                               0.400,   -0.158,   func_fast
+  c2_out[0]
+    Worst Pin: mc2/U3/Y                                                               0.400,   -0.155,   func_slow
+  c1_out[4]
+    Worst Pin: mc1/U7/Y                                                               0.400,   -0.155,   func_slow
+  sb/N14
+    Worst Pin: sb/U10/Y                                                               0.400,   -0.153,   func_fast
+  c1_out[3]
+    Worst Pin: mc1/U6/Y                                                               0.400,   -0.152,   func_slow
+  c1_out[2]
+    Worst Pin: mc1/U5/Y                                                               0.400,   -0.151,   func_fast
+  ab/cb/n52
+    Worst Pin: ab/cb/U54/Y                                                            0.400,   -0.151,   func_slow
+  c1_out[1]
+    Worst Pin: mc1/U4/Y                                                               0.400,   -0.147,   func_slow
+  c1_out[5]
+    Worst Pin: mc1/U8/Y                                                               0.400,   -0.145,   func_fast
+  a_out[4]
+    Worst Pin: ab/m2/U10/Y                                                            0.400,   -0.144,   func_fast
+  c2_out[2]
+    Worst Pin: mc2/U5/Y                                                               0.400,   -0.144,   func_fast
+  c2_out[4]
+    Worst Pin: mc2/U7/Y                                                               0.400,   -0.141,   func_fast
+  a_out[1]
+    Worst Pin: ab/m2/U7/Y                                                             0.400,   -0.141,   func_fast
+  sb/N15
+    Worst Pin: sb/U11/Y                                                               0.400,   -0.139,   func_fast
+  a_out[5]
+    Worst Pin: ab/m2/U11/Y                                                            0.400,   -0.139,   func_slow
+  c2_out[3]
+    Worst Pin: mc2/U6/Y                                                               0.400,   -0.139,   func_fast
+  c2_out[1]
+    Worst Pin: mc2/U4/Y                                                               0.400,   -0.139,   func_fast
+  c2_out[6]
+    Worst Pin: mc2/U9/Y                                                               0.400,   -0.138,   func_fast
+  c2_out[5]
+    Worst Pin: mc2/U8/Y                                                               0.400,   -0.132,   func_fast
+  c1_out[6]
+    Worst Pin: mc1/U9/Y                                                               0.400,   -0.132,   func_slow
+  c2_out[7]
+    Worst Pin: mc2/U10/Y                                                              0.400,   -0.131,   func_fast
+  a_out[3]
+    Worst Pin: ab/m2/U9/Y                                                             0.400,   -0.129,   func_fast
+  sb/N16
+    Worst Pin: sb/U12/Y                                                               0.400,   -0.129,   func_fast
+  c1_out[0]
+    Worst Pin: mc1/U3/Y                                                               0.400,   -0.129,   func_fast
+  c1_out[7]
+    Worst Pin: mc1/U10/Y                                                              0.400,   -0.124,   func_slow
+  a_out[0]
+    Worst Pin: ab/m2/U6/Y                                                             0.400,   -0.123,   func_fast
+  sb/N13
+    Worst Pin: sb/U9/Y                                                                0.400,   -0.123,   func_slow
+  sb/N18
+    Worst Pin: sb/U14/Y                                                               0.400,   -0.121,   func_slow
+  a_out[2]
+    Worst Pin: ab/m2/U8/Y                                                             0.400,   -0.119,   func_fast
+  ab/cb/n50
+    Worst Pin: ab/cb/U40/Y                                                            0.400,   -0.117,   func_slow
+  lb/n50
+    Worst Pin: lb/U60/Y                                                               0.400,   -0.115,   func_fast
+  lb/n10
+    Worst Pin: lb/U25/Y                                                               0.400,   -0.106,   func_fast
+  lb/n22
+    Worst Pin: lb/U37/Y                                                               0.400,   -0.100,   func_fast
+  lb/n28
+    Worst Pin: lb/U42/Y                                                               0.400,   -0.100,   func_fast
+  ab/sum[0]
+    Worst Pin: ab/h1/U1/Y                                                             0.400,   -0.095,   func_slow
+  ab/cb/n51
+    Worst Pin: ab/cb/U19/Y                                                            0.400,   -0.094,   func_fast
+  lb/n16
+    Worst Pin: lb/U31/Y                                                               0.400,   -0.091,   func_fast
+  ab/cb/n44
+    Worst Pin: ab/cb/U8/Y                                                             0.400,   -0.090,   func_slow
+  lb/n41
+    Worst Pin: lb/U54/Y                                                               0.400,   -0.089,   func_slow
+  lb/n3
+    Worst Pin: lb/U16/Y                                                               0.400,   -0.088,   func_slow
+  lb/n35
+    Worst Pin: lb/U48/Y                                                               0.400,   -0.085,   func_slow
+  ab/cb/n28
+    Worst Pin: ab/cb/U47/Y                                                            0.400,   -0.080,   func_fast
+  s_out[4]
+    Worst Pin: sb/sh_reg_4_/Q                                                         0.400,   -0.035,   func_fast
+  s_out[6]
+    Worst Pin: sb/sh_reg_6_/Q                                                         0.400,   -0.025,   func_slow
+  s_out[0]
+    Worst Pin: sb/sh_reg_0_/Q                                                         0.400,   -0.023,   func_slow
+  s_out[3]
+    Worst Pin: sb/sh_reg_3_/Q                                                         0.400,   -0.020,   func_slow
+  s_out[5]
+    Worst Pin: sb/sh_reg_5_/Q                                                         0.400,   -0.016,   func_fast
+  ab/cb/n38
+    Worst Pin: ab/cb/U27/Y                                                            0.400,   -0.015,   func_slow
+  s_out[1]
+    Worst Pin: sb/sh_reg_1_/Q                                                         0.400,   -0.013,   func_fast
+  s_out[2]
+    Worst Pin: sb/sh_reg_2_/Q                                                         0.400,   -0.010,   func_slow
+
+  ****** Clock network ******
+
+  ****** Remaining uncategorized fixable violations ******
+  
+* category  DRC23: Nets with small violation(> -0.005)(S)         5     -0.004     -0.015    0.03% |      14     -0.004     -0.040    0.03%
+** Net name & the worst violating pin name                                        constraint    slack    scenario **
+  ---------------------------------------                                         ----------    -----    --------
+  ab/cb/n15
+    Worst Pin: ab/cb/U6/Y                                                             0.400,   -0.004,   func_fast
+  lb/n54
+    Worst Pin: lb/U59/Y                                                               0.400,   -0.004,   func_fast
+  s_out[7]
+    Worst Pin: sb/sh_reg_7_/Q                                                         0.400,   -0.004,   func_fast
+  ab/m1out[6]
+    Worst Pin: ab/m1/U11/SO                                                           0.400,   -0.001,   func_slow
+  ab/m1out[2]
+    Worst Pin: ab/m1/U6/SO                                                            0.400,   -0.001,   func_fast
+  
+* category  DRC24: Nets are too short(TS)                         9     -1.230     -2.764    6.05% |      29     -1.230     -8.890    6.91%
+** Net name & the worst violating pin name                                        constraint    slack    scenario **
+  ---------------------------------------                                         ----------    -----    --------
+  ab/cb/n43
+    Worst Pin: ab/cb/U35/Y                                                            0.400,   -1.230,   func_fast
+  ab/cb/n1
+    Worst Pin: ab/cb/U9/Y                                                             0.400,   -0.335,   func_slow
+  ab/sum1[1]
+    Worst Pin: ab/U16/Y                                                               0.400,   -0.324,   func_slow
+  ab/cb/n5
+    Worst Pin: ab/cb/U13/Y                                                            0.400,   -0.276,   func_fast
+  ab/cb/n8
+    Worst Pin: ab/cb/U16/Y                                                            0.400,   -0.237,   func_slow
+  rb/n2
+    Worst Pin: rb/U4/Y                                                                0.400,   -0.163,   func_fast
+  lb/n29
+    Worst Pin: lb/U14/Y                                                               0.400,   -0.121,   func_fast
+  ab/cb/n33
+    Worst Pin: ab/cb/U5/Y                                                             0.400,   -0.064,   func_fast
+  ab/cb/n41
+    Worst Pin: ab/cb/U25/Y                                                            0.400,   -0.015,   func_slow
+  
+* category  DRC26: Other violations(OV)                          29     -1.424     -6.774   14.83% |     154     -1.424    -35.947   27.95%
+** Net name & the worst violating pin name                                        constraint    slack    scenario **
+  ---------------------------------------                                         ----------    -----    --------
+  ab/cb/n45
+    Worst Pin: ab/cb/U23/Y                                                            0.400,   -1.424,   func_fast
+  ab/cb/n26
+    Worst Pin: ab/cb/U17/Y                                                            0.400,   -0.938,   func_slow
+  lb/n49
+    Worst Pin: lb/U13/Y                                                               0.400,   -0.710,   func_slow
+  sb/n4
+    Worst Pin: sb/U5/Y                                                                0.400,   -0.565,   func_fast
+  sb/n3
+    Worst Pin: sb/U4/Y                                                                0.400,   -0.559,   func_fast
+  lb/n47
+    Worst Pin: lb/U1/Y                                                                0.400,   -0.387,   func_fast
+  sb/n5
+    Worst Pin: sb/U3/Y                                                                0.400,   -0.324,   func_slow
+  ab/m2/n4
+    Worst Pin: ab/m2/U2/Y                                                             0.400,   -0.224,   func_slow
+  ab/sum1[3]
+    Worst Pin: ab/U15/Y                                                               0.400,   -0.191,   func_slow
+  ab/sum1[2]
+    Worst Pin: ab/U5/Y                                                                0.400,   -0.185,   func_fast
+  ab/sum1[5]
+    Worst Pin: ab/U13/Y                                                               0.400,   -0.171,   func_slow
+  ab/sum1[4]
+    Worst Pin: ab/U14/Y                                                               0.400,   -0.167,   func_slow
+  lb/n55
+    Worst Pin: lb/U22/Y                                                               0.400,   -0.123,   func_fast
+  lb/n51
+    Worst Pin: lb/U19/Y                                                               0.400,   -0.106,   func_slow
+  a[2]
+    Worst Pin: a[2]                                                                   0.400,   -0.088,   func_fast
+  ab/sum1[7]
+    Worst Pin: ab/U41/SO                                                              0.400,   -0.087,   func_slow
+  b[7]
+    Worst Pin: b[7]                                                                   0.400,   -0.087,   func_fast
+  a[0]
+    Worst Pin: a[0]                                                                   0.400,   -0.081,   func_fast
+  a[1]
+    Worst Pin: a[1]                                                                   0.400,   -0.080,   func_fast
+  ab/cb/n46
+    Worst Pin: ab/cb/U36/Y                                                            0.400,   -0.065,   func_slow
+  ab/n19
+    Worst Pin: ab/U36/Y                                                               0.400,   -0.039,   func_slow
+  ab/n22
+    Worst Pin: ab/U34/Y                                                               0.400,   -0.038,   func_slow
+  sb/n7
+    Worst Pin: sb/U7/Y                                                                0.400,   -0.034,   func_slow
+  ab/n20
+    Worst Pin: ab/U35/Y                                                               0.400,   -0.025,   func_slow
+  b[5]
+    Worst Pin: b[5]                                                                   0.400,   -0.019,   func_slow
+  n5
+    Worst Pin: U4/Y                                                                   0.400,   -0.019,   func_slow
+  b[6]
+    Worst Pin: b[6]                                                                   0.400,   -0.017,   func_slow
+  ab/cb/n49
+    Worst Pin: ab/cb/U20/Y                                                            0.400,   -0.010,   func_fast
+  b[3]
+    Worst Pin: b[3]                                                                   0.400,   -0.009,   func_slow
